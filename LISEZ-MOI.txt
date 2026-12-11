@@ -1,0 +1,14 @@
+THE7DOOR AI OFFICE — Android V0.1
+
+Fonctions : 6 projets initiaux, ajout de projets, création et suivi des missions,
+attribution à des rôles, centre de validation, journal et export JSON.
+
+Limites : aucun modèle ni agent IA connecté pour le moment. Les données sont
+stockées dans le navigateur de cet appareil. Pour l'installer comme PWA et
+activer le mode hors ligne, il faut publier les fichiers sur un hébergement HTTPS.
+Pour synchroniser plusieurs appareils, il faudra ajouter une base de données
+et une authentification.
+
+Mise en ligne : publier index.html, manifest.webmanifest et sw.js à la racine
+d'un site HTTPS. Ouvrir l'adresse dans Chrome Android > menu ⋮ > Installer
+l'application / Ajouter à l'écran d'accueil.

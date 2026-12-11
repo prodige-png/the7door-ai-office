@@ -1,0 +1,9 @@
+{
+  "name": "THE7DOOR AI OFFICE",
+  "short_name": "THE7DOOR Office",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101a2b",
+  "description": "Centre de commande personnel des projets et agents IA."
+}
